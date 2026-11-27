@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VEXOR</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #080808;
+      color: white;
+      font-family: Tahoma, Arial, sans-serif;
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 24px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #252525;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: 900;
+      letter-spacing: 3px;
+      color: #ff3030;
+    }
+
+    nav a {
+      color: #bbb;
+      text-decoration: none;
+      margin-right: 18px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px 20px;
+      background: radial-gradient(ellipse at center, #241010 0%, #080808 65%);
+    }
+
+    .hero h1 {
+      font-size: clamp(55px, 14vw, 110px);
+      letter-spacing: 8px;
+      font-weight: 900;
+      color: white;
+      text-shadow: 0 0 30px #ff202055;
+    }
+
+    .hero h1 span {
+      color: #ff3030;
+    }
+
+    .hero p {
+      color: #aaa;
+      margin-top: 18px;
+      font-size: 16px;
+      line-height: 2;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 14px 35px;
+      background: #ff3030;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+    }
+
+    .about {
+      text-align: center;
+      padding: 55px 20px;
+      border-top: 1px solid #222;
+    }
+
+    .about h2 {
+      color: #ff3030;
+      margin-bottom: 18px;
+    }
+
+    .about p {
+      color: #999;
+      line-height: 2;
+    }
+
+    footer {
+      text-align: center;
+      padding: 22px;
+      color: #666;
+      border-top: 1px solid #222;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">VEXOR</div>
+    <nav>
+      <a href="#home">خانه</a>
+      <a href="#about">درباره ما</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>VE<span>X</span>OR</h1>
+      <p>فراتر از یک نام؛ آغاز یک مسیر متفاوت.</p>
+      <a class="btn" href="#about">بیشتر بدانید</a>
+    </section>
+
+    <section class="about" id="about">
+      <h2>به دنیای VEXOR خوش آمدید</h2>
+      <p>اینجا آغاز یک تجربه تازه است.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 VEXOR — All Rights Reserved
+  </footer>
+
+</body>
+</html>

@@ -2,143 +2,148 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VEXOR</title>
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      background: #080808;
-      color: white;
-      font-family: Tahoma, Arial, sans-serif;
-      min-height: 100vh;
-    }
-
-    header {
-      padding: 24px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-bottom: 1px solid #252525;
-    }
-
-    .logo {
-      font-size: 27px;
-      font-weight: 900;
-      letter-spacing: 3px;
-      color: #ff3030;
-    }
-
-    nav a {
-      color: #bbb;
-      text-decoration: none;
-      margin-right: 18px;
-      font-size: 14px;
-    }
-
-    .hero {
-      min-height: 75vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      padding: 30px 20px;
-      background: radial-gradient(ellipse at center, #241010 0%, #080808 65%);
-    }
-
-    .hero h1 {
-      font-size: clamp(55px, 14vw, 110px);
-      letter-spacing: 8px;
-      font-weight: 900;
-      color: white;
-      text-shadow: 0 0 30px #ff202055;
-    }
-
-    .hero h1 span {
-      color: #ff3030;
-    }
-
-    .hero p {
-      color: #aaa;
-      margin-top: 18px;
-      font-size: 16px;
-      line-height: 2;
-    }
-
-    .btn {
-      display: inline-block;
-      margin-top: 32px;
-      padding: 14px 35px;
-      background: #ff3030;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-      font-weight: bold;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: white;
-      color: black;
-    }
-
-    .about {
-      text-align: center;
-      padding: 55px 20px;
-      border-top: 1px solid #222;
-    }
-
-    .about h2 {
-      color: #ff3030;
-      margin-bottom: 18px;
-    }
-
-    .about p {
-      color: #999;
-      line-height: 2;
-    }
-
-    footer {
-      text-align: center;
-      padding: 22px;
-      color: #666;
-      border-top: 1px solid #222;
-      font-size: 12px;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEXOR | Beyond Limits</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#080808;color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+}
+header{
+ height:80px;padding:0 8%;
+ display:flex;align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid #242424;
+ background:#090909;
+}
+.logo{font-size:28px;font-weight:900;letter-spacing:4px}
+.logo span{color:#ff3030}
+nav{display:flex;gap:25px}
+nav a{color:#aaa;text-decoration:none;font-size:13px}
+nav a:hover{color:#ff3030}
+.hero{
+ min-height:620px;padding:100px 20px;
+ display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ text-align:center;
+ background:radial-gradient(ellipse at center,#351010 0%,#100909 35%,#080808 75%);
+}
+.tag{
+ color:#ff4545;font-size:12px;
+ letter-spacing:4px;margin-bottom:25px;
+}
+.hero h1{
+ font-size:clamp(65px,14vw,125px);
+ font-weight:900;letter-spacing:10px;
+ text-shadow:0 0 45px #ff202044;
+}
+.hero h1 span{color:#ff3030}
+.hero p{
+ color:#aaa;line-height:2.2;
+ max-width:520px;margin-top:20px;
+ font-size:15px;
+}
+.button{
+ display:inline-block;margin-top:35px;
+ padding:15px 35px;background:#e92727;
+ color:white;text-decoration:none;
+ font-weight:bold;border-radius:3px;
+ transition:.3s;
+}
+.button:hover{background:white;color:black}
+.section{
+ padding:90px 8%;text-align:center;
+ border-top:1px solid #222;
+}
+.section h2{font-size:30px;margin-bottom:20px}
+.section h2 span{color:#ff3030}
+.section p{
+ color:#999;line-height:2.2;
+ max-width:650px;margin:auto;
+}
+.cards{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:18px;margin-top:45px;
+}
+.card{
+ background:linear-gradient(145deg,#171717,#0c0c0c);
+ border:1px solid #292929;
+ padding:35px 20px;min-height:160px;
+ transition:.3s;
+}
+.card:hover{border-color:#e92727;transform:translateY(-5px)}
+.card h3{color:#ff3939;margin-bottom:15px}
+.card p{font-size:13px}
+footer{
+ border-top:1px solid #242424;
+ padding:30px 15px;text-align:center;
+ color:#666;font-size:12px;
+}
+@media(max-width:650px){
+ header{padding:0 5%;height:70px}
+ nav{gap:12px}
+ nav a{font-size:11px}
+ .logo{font-size:23px}
+ .hero{min-height:560px}
+ .cards{grid-template-columns:1fr}
+ .section{padding:70px 7%}
+}
+</style>
 </head>
 <body>
 
-  <header>
-    <div class="logo">VEXOR</div>
-    <nav>
-      <a href="#home">خانه</a>
-      <a href="#about">درباره ما</a>
-    </nav>
-  </header>
+<header>
+ <div class="logo">VE<span>X</span>OR</div>
+ <nav>
+  <a href="#home">خانه</a>
+  <a href="#about">درباره ما</a>
+  <a href="#vision">چشم‌انداز</a>
+ </nav>
+</header>
 
-  <main>
-    <section class="hero" id="home">
-      <h1>VE<span>X</span>OR</h1>
-      <p>فراتر از یک نام؛ آغاز یک مسیر متفاوت.</p>
-      <a class="btn" href="#about">بیشتر بدانید</a>
-    </section>
+<main>
+<section class="hero" id="home">
+ <div class="tag">WELCOME TO THE NEXT LEVEL</div>
+ <h1>VE<span>X</span>OR</h1>
+ <p>فراتر از محدودیت‌ها؛
+ آغاز مسیری متفاوت برای ساختن چیزی بزرگ‌تر.</p>
+ <a href="#about" class="button">کشف دنیای VEXOR</a>
+</section>
 
-    <section class="about" id="about">
-      <h2>به دنیای VEXOR خوش آمدید</h2>
-      <p>اینجا آغاز یک تجربه تازه است.</p>
-    </section>
-  </main>
+<section class="section" id="about">
+ <h2>WHAT IS <span>VEXOR?</span></h2>
+ <p>
+ VEXOR یک نام با یک هدف بزرگ است؛
+ ساختن تجربه‌ای متفاوت، مدرن و قدرتمند.
+ اینجا نقطه شروع یک مسیر تازه است.
+ </p>
+</section>
 
-  <footer>
-    © 2026 VEXOR — All Rights Reserved
-  </footer>
+<section class="section" id="vision">
+ <h2>OUR <span>VISION</span></h2>
+ <div class="cards">
+  <div class="card">
+   <h3>قدرت</h3>
+   <p>با جسارت حرکت می‌کنیم.</p>
+  </div>
+  <div class="card">
+   <h3>نوآوری</h3>
+   <p>همیشه به دنبال راهی تازه هستیم.</p>
+  </div>
+  <div class="card">
+   <h3>آینده</h3>
+   <p>به چیزی که می‌سازیم باور داریم.</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ © 2026 VEXOR — BEYOND LIMITS
+</footer>
 
 </body>
 </html>
